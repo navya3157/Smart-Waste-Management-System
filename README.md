@@ -1,4 +1,4 @@
- Smart Waste Management System ♻️
+## Smart Waste Management System ♻️
 
 ## Project Overview
 This project analyzes waste data and predicts waste levels using Machine Learning.
