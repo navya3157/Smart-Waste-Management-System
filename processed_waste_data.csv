@@ -1,0 +1,11 @@
+Area,Waste_Level,Collection_Frequency,Population,Suggestion
+Whitefield,80,2,50000,Increase collection frequency
+Marathahalli,70,3,60000,Maintain current schedule
+Indiranagar,40,5,30000,Maintain current schedule
+BTM,90,2,70000,Increase collection frequency
+Electronic City,60,3,80000,Maintain current schedule
+Yelahanka,30,6,40000,Reduce collection frequency
+KR Puram,85,2,65000,Increase collection frequency
+Hebbal,50,4,45000,Maintain current schedule
+Jayanagar,35,5,30000,Reduce collection frequency
+Malleshwaram,45,4,35000,Maintain current schedule
